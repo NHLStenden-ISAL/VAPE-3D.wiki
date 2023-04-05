@@ -1,1 +1,1 @@
-Welcome to the VAPL wiki!
+Welcome to the VAPE-3D wiki!
